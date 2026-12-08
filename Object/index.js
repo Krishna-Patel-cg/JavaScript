@@ -660,7 +660,7 @@ console.log(userJs)
 //   address: { city: 'Varanasi', pincode: 21311 }
 // }
 
-*/
+
 
 const s1={
     name:"Krishna",
@@ -673,3 +673,19 @@ let s2=JSON.parse(JSON.stringify(s1))   //{ name: 'Krishna', address: { city: 'V
 s2.name="Anjalee"
 s2.address.city="Ahmdabad"
 console.log(s1,s2)
+*/
+
+var students = [
+    { name: "Meera", marks: 88 },
+    { name: "Kabir", marks: 76 },
+    { name: "Ananya", marks: 92 }
+];
+
+let searchStd="Kabir"
+let requirdata={}
+for (let i=0;i<students.length;i++){
+    if(students[i].name==searchStd){
+        requirdata=students[i]
+    }
+}
+console.log(requirdata)
