@@ -7,4 +7,5 @@ console.log("Sliced array:", slicedPart);
 console.log("Original array:", origSlice);
 
 // 3.
+
 console.log(sixNums.slice(0, 3));
