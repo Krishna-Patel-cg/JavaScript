@@ -12,6 +12,7 @@ let arr2 = [3, 4];
 console.log(arr1.concat(arr2));
 
 // 3. 
+
 let p1 = ["x"];
 let p2 = ["y"];
 let p3 = ["z"];
