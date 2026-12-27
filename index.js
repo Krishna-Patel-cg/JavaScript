@@ -134,7 +134,15 @@
 // let isOn=roomTemp>comfortableTemp;
 // console.log("Need Ac on ",isOn)
 
-let requiredMinimuAttendes=80;
-let studentAttendence=79.99;
-let exam=studentAttendence>requiredMinimuAttendes;
-console.log(`Student appear in exam  -> ${exam}`)
+// let requiredMinimuAttendes=80;
+// let studentAttendence=79.99;
+// let exam=studentAttendence>requiredMinimuAttendes;
+// console.log(`Student appear in exam  -> ${exam}`)
+
+
+const numbers = [10, 20, 30, 40];
+const total = numbers.reduce((sum, num) => {
+    console.log(num)
+    return sum + num;
+}, 0);
+console.log(total);
