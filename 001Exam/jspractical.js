@@ -14,6 +14,7 @@
 //         console.log(fruit)
 //     }
 // })
+
 // var course="Javascript"
 // const score=[40,75,60]
 // let sum=0
